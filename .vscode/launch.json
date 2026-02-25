@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "externalConsole": true,
+      "cwd": "//wsl.localhost/Ubuntu/home/yassinekh/c-space-invaders-starter/src",
+      "program": "//wsl.localhost/Ubuntu/home/yassinekh/c-space-invaders-starter/src/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb"
+    }
+  ]
+}
