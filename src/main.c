@@ -45,6 +45,7 @@ int main(void)
     Entity invaders[INVADERS_ROWS * INVADERS_COLS]; 
     reset_game(&player, invaders, &bullet_active, &bullet_enemy_active);  
     GameState current_state = STATE_MENU;
+    
     while (running)
     {
         Uint32 ticks = SDL_GetTicks();   //'Time'
